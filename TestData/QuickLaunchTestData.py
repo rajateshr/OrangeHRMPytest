@@ -1,0 +1,1 @@
+quicklaunchicons=["Assign Leave","Leave List","Timesheets","Apply Leave","My Leave","My Timesheet"]
